@@ -19,6 +19,7 @@
 | Proje | Açıklama | Teknolojiler | Link |
 |---|---|---|---|
 | **🌐 Kişisel Portföy** | Kategorili proje vitrini, mühendislik çözüm hikayeleri, koyu/açık tema ve otomatik GitHub Pages yayını | React 19, TypeScript, Tailwind CSS, Vitest | [Repo](https://github.com/osmanuguz/osman-portfolio) • [Canlı Site](https://osmanuguz.github.io/osman-portfolio/) |
+| **♫ OzSound** | Bağımsız sanatçılar için ücretsiz müzik yayınlama, dalga formu çalar & Web Audio 3D Atmos (HRTF) | React 19, TypeScript, Web Audio API, IndexedDB, Zustand, Zod, Vitest | [Repo](https://github.com/osmanuguz/OzSound) • [Canlı Site](https://osmanuguz.github.io/OzSound/) |
 | **📋 FlowBoard** | Kurumsal Next.js App Router Kanban & görev yönetim paneli | Next.js, TypeScript, TanStack Query, Zustand, React Hook Form, Zod, Vitest | [Repo](https://github.com/osmanuguz/FlowBoard_NextJS) |
 | **🍲 OzCook Web** | Türkçe yemek tarifleri, AI mutfak asistanı, sağlık modları ve özel Türkçe Tarif API entegrasyonu | React, TypeScript, TanStack Query, Zustand, Zod, Vitest, Playwright | [Repo](https://github.com/osmanuguz/OzCook_Web) • [Canlı Site](https://oz-cook-web.vercel.app/) |
 | **⚡ OzCook Türkçe Tarif API** | 805+ gerçek fotoğraflı ve YouTube videolu Türkçe yemek tarifi REST API + OpenAPI 3.0 + Hibrit AI | Node.js, Express, REST API, OpenAPI 3.0, Gemini AI | [Repo](https://github.com/osmanuguz/OzCook_Turkish_Recipe_API) |
